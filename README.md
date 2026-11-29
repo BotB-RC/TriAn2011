@@ -13,7 +13,7 @@
 | **Nhóm trưởng** *(Leader)* | Nguyễn Nam Phong | [@091287xdsd-bit](https://github.com/091287xdsd-bit) |
 | **Trang Home** *(Trang chủ)* | [Tên thành viên 1]<br>[Tên thành viên 2] | [@username1](https://github.com/username1)<br>[@username2](https://github.com/username2) |
 | **Trang Send** *(Gửi thư)* | Nguyễn Đăng Minh <br> Lê Hoàng Long | [@happymoon170110-ui](https://github.com/happymoon170110-ui)<br>[@ItzMeJimmy](https://github.com/ItzMeJimmy) |
-| **Trang View** *(Xem thư)* | Lê Phước Toàn<br>[Tên thành viên 6] | [@lptoan109](https://github.com/lptoan109)<br>[@username6](https://github.com/username6) |
+| **Trang View** *(Xem thư)* | Lê Phước Toàn<br> Nghiêm Xuân Khôi | [@lptoan109](https://github.com/lptoan109)<br>[@xkk-csu](https://github.com/xkk-csu) |
 
 ## 2. Giới thiệu Project
 * **Mục đích:** Tạo không gian trực tuyến để học sinh gửi lời chúc, đồng thời lưu trữ những lời tri ân  đến quý Thầy Cô nhân dịp 20/11.
