@@ -23,8 +23,8 @@
   * **Trang View:** Trang view là nơi tổng hợp và hiển thị các lời chúc, lời cảm ơn gửi đến thầy cô nhân dịp Ngày Nhà giáo Việt Nam 20/11. Người dùng có thể duyệt xem những lời tri ân đã được chia sẻ từ cộng đồng và câu lạc bộ trong một giao diện lưu niệm tập trung. Đây là không gian lưu giữ kỷ niệm và lan tỏa tình cảm trân trọng dành cho đội ngũ nhà giáo.
 
 ## 3. Quá trình thực hiện
-* **Công nghệ & Công cụ sử dụng:** [Công cụ đã sử dụng]
+* **Công nghệ & Công cụ sử dụng:** gemini , chat gpt , claude , VScode
 * **Quá trình triển khai theo nhóm:**
-  * **Nhóm Home:** [Mô tả ngắn gọn công việc đã làm]
+  * **Nhóm Home:** Nam Phong đảm nhiệm làm backend nối các trang , Nhật Dương làm UI của trang
   * **Nhóm Send:** Đăng Minh đảm nhận định hướng nội dung, rà soát, hoàn thiện website và kết nối backend(ban đầu); Hoàng Long phụ trách lập trình, phát triển giao diện và tiếp nhận phản hồi để chỉnh sửa, cải thiện thiết kế cũng như trải nghiệm người dùng.
   * **Nhóm View:** Phước Toàn đảm nhận việc viết code phát triển backend, Xuân Khôi đảm nhận việc thiết kế giao diện, màu sắc, hình ảnh.
