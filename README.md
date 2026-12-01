@@ -11,7 +11,7 @@
 | Nhóm phụ trách | Thành viên | GitHub |
 | :--- | :--- | :--- |
 | **Nhóm trưởng** *(Leader)* | Nguyễn Nam Phong | [@091287xdsd-bit](https://github.com/091287xdsd-bit) |
-| **Trang Home** *(Trang chủ)* | Nguyễn Nam Phong<br>Nhật Dương | [@username1](https://github.com/username1)<br>[@username2](https://github.com/username2) |
+| **Trang Home** *(Trang chủ)* | Nguyễn Nam Phong<br>Nhật Dương | [091287xdsd@gmail.com](https://github.com/username1)<br>[@username2](https://github.com/username2) |
 | **Trang Send** *(Gửi thư)* | Nguyễn Đăng Minh <br> Lê Hoàng Long | [@happymoon170110-ui](https://github.com/happymoon170110-ui)<br>[@ItzMeJimmy](https://github.com/ItzMeJimmy) |
 | **Trang View** *(Xem thư)* | Lê Phước Toàn<br> Nghiêm Xuân Khôi | [@lptoan109](https://github.com/lptoan109)<br>[@xkk-csu](https://github.com/xkk-csu) |
 
